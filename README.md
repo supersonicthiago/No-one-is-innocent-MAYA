@@ -91,3 +91,32 @@ La documentación del desarrollo y los materiales correspondientes a cada etapa 
 Santiago Olive
 
 Proyecto de desarrollo individual realizado para integrar conocimientos de programación, diseño multimedia, ilustración vectorial y animación.
+
+## Testing y Playtesting
+
+### Pruebas técnicas
+
+- Verificación del funcionamiento de las decisiones.
+- Comprobación de los tres finales.
+- Pruebas de las variables del juego.
+- Verificación de la navegación entre escenas.
+
+### Playtesting
+
+- **Participante:** Gabi
+- **Fecha:** diciembre de 2026
+- **Versión:** final
+
+Se realizó una prueba de jugabilidad para evaluar la experiencia general. El participante pudo avanzar por los diálogos, utilizar las opciones disponibles y completar una partida hasta llegar a uno de los finales.
+
+**Resultados**
+
+- **Comprensión de la historia:** muy buena.
+- **Uso de los botones:** correcto.
+- **Comprensión de las decisiones:** muy buena.
+- **Funcionamiento de la interfaz:** correcto.
+- **Finalización de la partida:** completada.
+
+**Conclusión**
+
+La prueba permitió comprobar el correcto funcionamiento general del videojuego y la experiencia de juego.
