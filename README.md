@@ -107,7 +107,7 @@ Proyecto de desarrollo individual realizado para integrar conocimientos de progr
 - **Fecha:** diciembre de 2026
 - **Versión:** final
 
-Se realizó una prueba de jugabilidad para evaluar la experiencia general. El participante pudo avanzar por los diálogos, utilizar las opciones disponibles y completar una partida hasta llegar a uno de los finales.
+Se realizó una prueba de jugabilidad para evaluar la experiencia general. Gabriel pudo avanzar por los diálogos, utilizar las opciones disponibles y completar una partida hasta llegar a uno de los 3 finales.
 
 **Resultados**
 
